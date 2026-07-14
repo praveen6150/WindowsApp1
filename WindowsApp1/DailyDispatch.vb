@@ -54,4 +54,6 @@ Public Class DailyDispatch
         CrystalReportViewer1.ReportSource = myReport
         CrystalReportViewer1.Refresh()
     End Sub
+
+
 End Class

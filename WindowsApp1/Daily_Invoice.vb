@@ -1,6 +1,5 @@
 ﻿Imports CrystalDecisions.CrystalReports.Engine
 Imports CrystalDecisions.Shared
-
 Public Class Daily_Invoice
     Dim myReport As New ReportDocument
     Dim crConnectionInfo As New ConnectionInfo
@@ -51,5 +50,4 @@ Public Class Daily_Invoice
         CrystalReportViewer1.ReportSource = myReport
         CrystalReportViewer1.Refresh()
     End Sub
-
 End Class

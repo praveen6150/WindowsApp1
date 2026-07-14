@@ -121,8 +121,8 @@ Public Class CallOfOrder
         DataGridView1.Refresh()
         Return con1
     End Function
-
     Private Sub CallOfOrder_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+        Me.Location = New Point(1, 1)
         TextBox13.Text = DateTime.Now.ToString("yyyyMMddHHmmss")
 
         If Not (connection.State = ConnectionState.Open) Then
@@ -265,8 +265,5 @@ Public Class CallOfOrder
     Private Sub Button4_Click(sender As Object, e As EventArgs) Handles Button4.Click
         CallOfOrderPrint.Show()
         CallOfOrderPrint.BringToFront()
-
     End Sub
-
-
 End Class

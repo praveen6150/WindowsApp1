@@ -11,7 +11,7 @@
     <AssemblyName>WindowsApp1</AssemblyName>
     <FileAlignment>512</FileAlignment>
     <MyType>WindowsForms</MyType>
-    <TargetFrameworkVersion>v4.6.1</TargetFrameworkVersion>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
     <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
     <Deterministic>true</Deterministic>
     <IsWebBootstrapper>false</IsWebBootstrapper>
@@ -30,6 +30,7 @@
     <UseApplicationTrust>false</UseApplicationTrust>
     <PublishWizardCompleted>true</PublishWizardCompleted>
     <BootstrapperEnabled>true</BootstrapperEnabled>
+    <TargetFrameworkProfile />
   </PropertyGroup>
   <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
     <PlatformTarget>AnyCPU</PlatformTarget>
@@ -79,11 +80,12 @@
     <ApplicationManifest>My Project\app.manifest</ApplicationManifest>
   </PropertyGroup>
   <ItemGroup>
-    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
-    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
-    <Reference Include="CrystalDecisions.Shared, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
-    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
-    <Reference Include="FlashControlV71, Version=1.0.3187.32366, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Data.AdoDotNetInterop, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="Microsoft.VisualStudio.Interop, Version=17.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL" />
     <Reference Include="Oracle.ManagedDataAccess, Version=4.122.18.3, Culture=neutral, PublicKeyToken=89b483f429c47342, processorArchitecture=MSIL" />
     <Reference Include="System" />
     <Reference Include="System.Data" />
@@ -92,6 +94,7 @@
     <Reference Include="System.Web" />
     <Reference Include="System.Web.Services" />
     <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
     <Reference Include="System.Xml" />
     <Reference Include="System.Core" />
     <Reference Include="System.Xml.Linq" />
@@ -112,6 +115,12 @@
     <Import Include="System.Threading.Tasks" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="AbsoluteRMs.Designer.vb">
+      <DependentUpon>AbsoluteRMs.vb</DependentUpon>
+    </Compile>
+    <Compile Include="AbsoluteRMs.vb">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="CallOfOrder.Designer.vb">
       <DependentUpon>CallOfOrder.vb</DependentUpon>
     </Compile>
@@ -128,6 +137,12 @@
       <DependentUpon>CurrentStock.vb</DependentUpon>
     </Compile>
     <Compile Include="CurrentStock.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Customer_P.Designer.vb">
+      <DependentUpon>Customer_P.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Customer_P.vb">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="DailyDispatch.Designer.vb">
@@ -148,6 +163,18 @@
     <Compile Include="Daily_Invoice.vb">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Include="Debugging_Win.Designer.vb">
+      <DependentUpon>Debugging_Win.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Debugging_Win.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Details_Window.Designer.vb">
+      <DependentUpon>Details_Window.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Details_Window.vb">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="DubaiPoliceReport.Designer.vb">
       <DependentUpon>DubaiPoliceReport.vb</DependentUpon>
     </Compile>
@@ -158,6 +185,18 @@
       <DependentUpon>ELRM.vb</DependentUpon>
     </Compile>
     <Compile Include="ELRM.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EL_Add_New_Product.Designer.vb">
+      <DependentUpon>EL_Add_New_Product.vb</DependentUpon>
+    </Compile>
+    <Compile Include="EL_Add_New_Product.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EL_Forecast_Qty.Designer.vb">
+      <DependentUpon>EL_Forecast_Qty.vb</DependentUpon>
+    </Compile>
+    <Compile Include="EL_Forecast_Qty.vb">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="Form1.vb">
@@ -179,16 +218,36 @@
     <Compile Include="HiredIGWt.vb">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Include="HiredPickup.Designer.vb">
+      <DependentUpon>HiredPickup.vb</DependentUpon>
+    </Compile>
+    <Compile Include="HiredPickup.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ItemQuery.Designer.vb">
+      <DependentUpon>ItemQuery.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ItemQuery.vb">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="LoadingBay.Designer.vb">
       <DependentUpon>LoadingBay.vb</DependentUpon>
     </Compile>
     <Compile Include="LoadingBay.vb">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Include="Matching_Details.Designer.vb">
+      <DependentUpon>Matching_Details.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Matching_Details.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Microsoft\Office\Interop.vb" />
     <Compile Include="My Project\AssemblyInfo.vb" />
     <Compile Include="My Project\Application.Designer.vb">
       <AutoGen>True</AutoGen>
       <DependentUpon>Application.myapp</DependentUpon>
+      <DesignTime>True</DesignTime>
     </Compile>
     <Compile Include="My Project\Resources.Designer.vb">
       <AutoGen>True</AutoGen>
@@ -199,6 +258,12 @@
       <AutoGen>True</AutoGen>
       <DependentUpon>Settings.settings</DependentUpon>
       <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="NewProduct.Designer.vb">
+      <DependentUpon>NewProduct.vb</DependentUpon>
+    </Compile>
+    <Compile Include="NewProduct.vb">
+      <SubType>Form</SubType>
     </Compile>
     <Compile Include="PendingPurchaseOrder.Designer.vb">
       <DependentUpon>PendingPurchaseOrder.vb</DependentUpon>
@@ -212,16 +277,46 @@
     <Compile Include="PendingSOProd.vb">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Include="Production_Dispatch.Designer.vb">
+      <DependentUpon>Production_Dispatch.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Production_Dispatch.vb">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="RawMaterialConsumptionIG.Designer.vb">
       <DependentUpon>RawMaterialConsumptionIG.vb</DependentUpon>
     </Compile>
     <Compile Include="RawMaterialConsumptionIG.vb">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Include="Req.Designer.vb">
+      <DependentUpon>Req.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Req.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Requisition_List.Designer.vb">
+      <DependentUpon>Requisition_List.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Requisition_List.vb">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="RMConsmD.Designer.vb">
       <DependentUpon>RMConsmD.vb</DependentUpon>
     </Compile>
     <Compile Include="RMConsmD.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RMPur.Designer.vb">
+      <DependentUpon>RMPur.vb</DependentUpon>
+    </Compile>
+    <Compile Include="RMPur.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RM_Supplier_Reporting.Designer.vb">
+      <DependentUpon>RM_Supplier_Reporting.vb</DependentUpon>
+    </Compile>
+    <Compile Include="RM_Supplier_Reporting.vb">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="SalesCustomerwise.Designer.vb">
@@ -242,6 +337,12 @@
     <Compile Include="SalesmanAgingPDC.vb">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Include="Salesman_Sales_Chart.Designer.vb">
+      <DependentUpon>Salesman_Sales_Chart.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Salesman_Sales_Chart.vb">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="SalesRegionWiseCon.Designer.vb">
       <DependentUpon>SalesRegionWiseCon.vb</DependentUpon>
     </Compile>
@@ -250,6 +351,9 @@
     </Compile>
   </ItemGroup>
   <ItemGroup>
+    <EmbeddedResource Include="AbsoluteRMs.resx">
+      <DependentUpon>AbsoluteRMs.vb</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="CallOfOrder.resx">
       <DependentUpon>CallOfOrder.vb</DependentUpon>
     </EmbeddedResource>
@@ -258,6 +362,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="CurrentStock.resx">
       <DependentUpon>CurrentStock.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Customer_P.resx">
+      <DependentUpon>Customer_P.vb</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="DailyDispatch.resx">
       <DependentUpon>DailyDispatch.vb</DependentUpon>
@@ -268,11 +375,23 @@
     <EmbeddedResource Include="Daily_Invoice.resx">
       <DependentUpon>Daily_Invoice.vb</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="Debugging_Win.resx">
+      <DependentUpon>Debugging_Win.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Details_Window.resx">
+      <DependentUpon>Details_Window.vb</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="DubaiPoliceReport.resx">
       <DependentUpon>DubaiPoliceReport.vb</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="ELRM.resx">
       <DependentUpon>ELRM.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EL_Add_New_Product.resx">
+      <DependentUpon>EL_Add_New_Product.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EL_Forecast_Qty.resx">
+      <DependentUpon>EL_Forecast_Qty.vb</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Form1.resx">
       <DependentUpon>Form1.vb</DependentUpon>
@@ -283,8 +402,17 @@
     <EmbeddedResource Include="HiredIGWt.resx">
       <DependentUpon>HiredIGWt.vb</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="HiredPickup.resx">
+      <DependentUpon>HiredPickup.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ItemQuery.resx">
+      <DependentUpon>ItemQuery.vb</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="LoadingBay.resx">
       <DependentUpon>LoadingBay.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Matching_Details.resx">
+      <DependentUpon>Matching_Details.vb</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="My Project\Resources.resx">
       <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
@@ -292,17 +420,35 @@
       <CustomToolNamespace>My.Resources</CustomToolNamespace>
       <SubType>Designer</SubType>
     </EmbeddedResource>
+    <EmbeddedResource Include="NewProduct.resx">
+      <DependentUpon>NewProduct.vb</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="PendingPurchaseOrder.resx">
       <DependentUpon>PendingPurchaseOrder.vb</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="PendingSOProd.resx">
       <DependentUpon>PendingSOProd.vb</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="Production_Dispatch.resx">
+      <DependentUpon>Production_Dispatch.vb</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="RawMaterialConsumptionIG.resx">
       <DependentUpon>RawMaterialConsumptionIG.vb</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="Req.resx">
+      <DependentUpon>Req.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Requisition_List.resx">
+      <DependentUpon>Requisition_List.vb</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="RMConsmD.resx">
       <DependentUpon>RMConsmD.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RMPur.resx">
+      <DependentUpon>RMPur.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RM_Supplier_Reporting.resx">
+      <DependentUpon>RM_Supplier_Reporting.vb</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="SalesCustomerwise.resx">
       <DependentUpon>SalesCustomerwise.vb</DependentUpon>
@@ -312,6 +458,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="SalesmanAgingPDC.resx">
       <DependentUpon>SalesmanAgingPDC.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Salesman_Sales_Chart.resx">
+      <DependentUpon>Salesman_Sales_Chart.vb</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="SalesRegionWiseCon.resx">
       <DependentUpon>SalesRegionWiseCon.vb</DependentUpon>
@@ -347,6 +496,35 @@
   </ItemGroup>
   <ItemGroup>
     <WCFMetadata Include="Connected Services\" />
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="Microsoft.Office.Core">
+      <Guid>{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}</Guid>
+      <VersionMajor>2</VersionMajor>
+      <VersionMinor>8</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="Microsoft.Office.Interop.Excel">
+      <Guid>{00020813-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>8</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="VBIDE">
+      <Guid>{0002E157-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>5</VersionMajor>
+      <VersionMinor>3</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
 </Project>

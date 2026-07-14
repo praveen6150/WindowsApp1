@@ -39,7 +39,7 @@ Partial Class SalesIGCode
         Me.CrystalReportViewer1.Location = New System.Drawing.Point(0, 0)
         Me.CrystalReportViewer1.Name = "CrystalReportViewer1"
         Me.CrystalReportViewer1.ReuseParameterValuesOnRefresh = True
-        Me.CrystalReportViewer1.Size = New System.Drawing.Size(1200, 450)
+        Me.CrystalReportViewer1.Size = New System.Drawing.Size(1202, 450)
         Me.CrystalReportViewer1.TabIndex = 0
         '
         'Label1
@@ -86,7 +86,7 @@ Partial Class SalesIGCode
         'SalesIGCode
         '
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Inherit
-        Me.ClientSize = New System.Drawing.Size(1200, 450)
+        Me.ClientSize = New System.Drawing.Size(1202, 450)
         Me.Controls.Add(Me.Button1)
         Me.Controls.Add(Me.DateTimePicker2)
         Me.Controls.Add(Me.Label2)
