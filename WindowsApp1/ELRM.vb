@@ -809,7 +809,6 @@ Public Class ELRM
                 End If
             End If
         End If
-
     End Sub
 
     Private Sub CheckBox12_CheckedChanged(sender As Object, e As EventArgs) Handles CheckBox12.CheckedChanged
